@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinos de Viajes - Actividad Bootstrap</title>
+    <!-- CDN de Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            padding-top: 20px;
+            padding-bottom: 20px;
+            background-color: #f8f9fa;
+        }
+        
+        .seccion-encabezado {
+            background-color: #0d6efd;
+            color: white;
+            padding: 30px 0;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+        
+        .seccion-naranja {
+            background-color: #fd7e14;
+            color: white;
+            padding: 20px;
+            border-radius: 5px;
+            height: 100%;
+        }
+        
+        .seccion-verde {
+            background-color: #198754;
+            color: white;
+            padding: 20px;
+            border-radius: 5px;
+            height: 100%;
+        }
+        
+        .seccion-morada {
+            background-color: #6f42c1;
+            color: white;
+            padding: 20px;
+            border-radius: 5px;
+            height: 100%;
+        }
+        
+        .seccion-azul-claro {
+            background-color: #0dcaf0;
+            color: white;
+            padding: 20px;
+            border-radius: 5px;
+            height: 100%;
+        }
+        
+        .seccion-roja {
+            background-color: #dc3545;
+            color: white;
+            padding: 20px;
+            border-radius: 5px;
+            height: 100%;
+        }
+        
+        .seccion-gris {
+            background-color: #6c757d;
+            color: white;
+            padding: 20px;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+        
+        .seccion-columnas {
+            margin-bottom: 20px;
+        }
+        
+        .columna {
+            margin-bottom: 15px;
+        }
+        
+        .imagen-destino {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 5px;
+            margin-bottom: 15px;
+        }
+        
+        .seccion-extra {
+            margin-bottom: 20px;
+        }
+        
+        .seccion-extra .columna-extra {
+            background-color: #20c997;
+            color: white;
+            padding: 15px;
+            border-radius: 5px;
+            height: 100%;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <!-- Contenedor principal -->
+    <div class="container">
+        
+        <!-- Sección 1: Encabezado -->
+        <div class="row">
+            <div class="col-12">
+                <div class="seccion-encabezado text-center">
+                    <h1>Destinos de Viajes</h1>
+                    <p class="lead">Explora los lugares más increíbles del mundo</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Sección 2: Tres columnas -->
+        <div class="row seccion-columnas">
+            <!-- Columna 1 - Naranja -->
+            <div class="col-12 col-md-4 columna">
+                <div class="seccion-naranja">
+                    <h3>Playa Paradisíaca</h3>
+                    <p>Disfruta del sol, la arena y el mar en nuestras playas exclusivas. Perfecto para relajarse y desconectar del estrés diario.</p>
+                    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Playa tropical" class="imagen-destino">
+                    <ul>
+                        <li>Aguas cristalinas</li>
+                        <li>Arenas blancas</li>
+                        <li>Actividades acuáticas</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Columna 2 - Verde -->
+            <div class="col-12 col-md-4 columna">
+                <div class="seccion-verde">
+                    <h3>Aventura en la Montaña</h3>
+                    <p>Para los amantes de la naturaleza y el deporte. Senderismo, escalada y paisajes impresionantes te esperan.</p>
+                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Montañas" class="imagen-destino">
+                    <ul>
+                        <li>Rutas de senderismo</li>
+                        <li>Vistas panorámicas</li>
+                        <li>Contacto con la naturaleza</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Columna 3 - Morada -->
+            <div class="col-12 col-md-4 columna">
+                <div class="seccion-morada">
+                    <h3>Ciudad Cultural</h3>
+                    <p>Sumérgete en la historia, el arte y la gastronomía de las ciudades más fascinantes del mundo.</p>
+                    <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Ciudad" class="imagen-destino">
+                    <ul>
+                        <li>Museos y galerías</li>
+                        <li>Arquitectura histórica</li>
+                        <li>Gastronomía local</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Sección 3: Dos columnas desiguales -->
+        <div class="row seccion-columnas">
+            <!-- Columna 1 - 8/12 -->
+            <div class="col-12 col-md-8 columna">
+                <div class="seccion-azul-claro">
+                    <h3>Destinos Populares</h3>
+                    <p>Descubre los destinos más populares entre nuestros viajeros. Desde playas exóticas hasta ciudades llenas de historia, tenemos opciones para todos los gustos.</p>
+                    <img src="https://images.unsplash.com/photo-1552733407-5d5c46c3bb3b?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Destinos populares" class="imagen-destino">
+                    <p>Nuestros destinos populares incluyen opciones para familias, parejas y viajeros solitarios. Cada destino ha sido cuidadosamente seleccionado para garantizar una experiencia única.</p>
+                </div>
+            </div>
+            
+            <!-- Columna 2 - 4/12 -->
+            <div class="col-12 col-md-4 columna">
+                <div class="seccion-roja">
+                    <h3>Ofertas Especiales</h3>
+                    <p>No te pierdas nuestras ofertas especiales de temporada. Descuentos exclusivos para reservas anticipadas.</p>
+                    <img src="https://images.unsplash.com/photo-1530789253388-582c481c54b0?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Ofertas" class="imagen-destino">
+                    <p>Aprovecha nuestras promociones limitadas y planifica tu próximo viaje con los mejores precios del mercado.</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Sección Extra: 4 columnas que cambian distribución -->
+        <div class="row seccion-extra">
+            <div class="col-12">
+                <h2 class="text-center mb-4">Tipos de Viaje</h2>
+            </div>
+            <!-- Columna 1 -->
+            <div class="col-12 col-sm-6 col-md-3 columna">
+                <div class="seccion-extra columna-extra">
+                    <h4>Familiar</h4>
+                    <p>Viajes diseñados para toda la familia con actividades para todas las edades.</p>
+                    <img src="https://images.unsplash.com/photo-1539635278303-d4002c07eae3?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Viaje familiar" class="imagen-destino">
+                </div>
+            </div>
+            
+            <!-- Columna 2 -->
+            <div class="col-12 col-sm-6 col-md-3 columna">
+                <div class="seccion-extra columna-extra">
+                    <h4>Aventura</h4>
+                    <p>Para los más intrépidos que buscan emociones fuertes y experiencias únicas.</p>
+                    <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Aventura" class="imagen-destino">
+                </div>
+            </div>
+            
+            <!-- Columna 3 -->
+            <div class="col-12 col-sm-6 col-md-3 columna">
+                <div class="seccion-extra columna-extra">
+                    <h4>Romántico</h4>
+                    <p>Destinos perfectos para parejas que buscan momentos especiales juntos.</p>
+                    <img src="https://images.unsplash.com/photo-1519677100203-a0e668c92439?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Viaje romántico" class="imagen-destino">
+                </div>
+            </div>
+            
+            <!-- Columna 4 -->
+            <div class="col-12 col-sm-6 col-md-3 columna">
+                <div class="seccion-extra columna-extra">
+                    <h4>Cultural</h4>
+                    <p>Sumérgete en la historia, arte y tradiciones de destinos fascinantes.</p>
+                    <img src="https://images.unsplash.com/photo-1523531294919-4bcd7c65e216?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Cultura" class="imagen-destino">
+                </div>
+            </div>
+        </div>
+        
+        <!-- Sección 4: Pie de página -->
+        <div class="row">
+            <div class="col-12">
+                <div class="seccion-gris text-center">
+                    <p>© 2025 Jair Andres Trujillo</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts de Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
